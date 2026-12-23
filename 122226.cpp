@@ -272,10 +272,10 @@ vector<vector<string>> accountsMerge(vector<vector<string>>& accounts) {
 
     vector<vector<string>> ans;
 
-    for(auto [groupID, emailIDS] : mergedAccounts) {
+    for(auto [groupID, nodeIDS] : mergedAccounts) {
         vector<string> nameEmailIDS = {groupNumberToNameMapping[groupID]};
 
-        for(auto emailID : emailIDS) nameEmailIDS.push_back(nodeIDToEmailIDMapping[emailID]);
+        for(auto nodeID : nodeIDS) nameEmailIDS.push_back(nodeIDToEmailIDMapping[nodeID]);
 
         sort(nameEmailIDS.begin() + 1, nameEmailIDS.end());
 
@@ -286,6 +286,6 @@ vector<vector<string>> accountsMerge(vector<vector<string>>& accounts) {
 }
 
 int main() {
-    
+
     return 0;
 }
